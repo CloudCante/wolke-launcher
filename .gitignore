@@ -1,0 +1,14 @@
+/target/
+/android/.gradle/
+/android/build/
+/android/local.properties
+/android/src/main/jniLibs/
+.idea/
+*.iml
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
